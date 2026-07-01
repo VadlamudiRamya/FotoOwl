@@ -1,0 +1,8 @@
+﻿remotion/src/index.ts(7,5): error TS1005: '>' expected.
+remotion/src/index.ts(7,7): error TS1005: ')' expected.
+remotion/src/index.ts(9,26): error TS1005: ':' expected.
+remotion/src/index.ts(10,12): error TS1005: ':' expected.
+remotion/src/index.ts(11,16): error TS1005: ':' expected.
+remotion/src/index.ts(12,17): error TS1005: ':' expected.
+remotion/src/index.ts(13,4): error TS1109: Expression expected.
+remotion/src/index.ts(14,1): error TS1109: Expression expected.

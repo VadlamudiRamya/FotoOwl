@@ -1,0 +1,26 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\vadla\OneDrive\Desktop\Owl\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\vadla\OneDrive\Desktop\Owl
+plugins: anyio-4.14.1, langsmith-0.9.4
+collecting ... collected 11 items
+
+tests/test_compiler_retry_loop.py::test_route_after_compile_success_goes_to_renderer PASSED [  9%]
+tests/test_compiler_retry_loop.py::test_route_after_compile_retries_when_under_cap PASSED [ 18%]
+tests/test_compiler_retry_loop.py::test_route_after_compile_hits_hard_cap PASSED [ 27%]
+tests/test_compiler_retry_loop.py::test_failure_exit_produces_structured_failure_not_crash PASSED [ 36%]
+tests/test_compiler_retry_loop.py::test_compiler_fixer_packages_error_and_snippet_for_retry PASSED [ 45%]
+tests/test_full_pipeline.py::test_full_pipeline_reaches_render_on_first_try PASSED [ 54%]
+tests/test_full_pipeline.py::test_pipeline_exits_gracefully_after_max_retries PASSED [ 63%]
+tests/test_intent_parser.py::test_intent_parser_differentiates_prompts PASSED [ 72%]
+tests/test_llm_judge_coherence.py::test_llm_judge_scores_coherent_storyboard_highly PASSED [ 81%]
+tests/test_llm_judge_coherence.py::test_llm_judge_flags_incoherent_storyboard PASSED [ 90%]
+tests/test_storyboard_writer.py::test_storyboard_selects_subset_of_images PASSED [100%]
+
+============================== warnings summary ===============================
+venv\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py:128
+  C:\Users\vadla\OneDrive\Desktop\Owl\venv\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py:128: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+    if asyncio.iscoroutinefunction(f):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 11 passed, 1 warning in 5.86s ========================

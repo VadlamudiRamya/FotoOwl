@@ -1,0 +1,9 @@
+{
+  "pacing": "slow",
+  "visual_style": "cinematic",
+  "caption_tone": "emotional",
+  "transition_preference": "crossfade",
+  "color_treatment": "warm",
+  "target_duration_seconds": 24,
+  "rationale": "Wedding + 'slow and emotional' + 'warm tones' maps directly to cinematic/slow/emotional/warm."
+}

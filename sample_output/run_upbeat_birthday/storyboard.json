@@ -1,0 +1,61 @@
+{
+  "title": "Let's Go!",
+  "scenes": [
+    {
+      "scene_id": "s1",
+      "image_filename": "couple_smiling.jpg",
+      "start_seconds": 0.0,
+      "duration_seconds": 1.2,
+      "caption": "THE PARTY STARTS",
+      "transition_in": "zoom",
+      "camera_motion": "static"
+    },
+    {
+      "scene_id": "s2",
+      "image_filename": "toast_speech.jpg",
+      "start_seconds": 1.2,
+      "duration_seconds": 1.5,
+      "caption": "CHEERS!",
+      "transition_in": "zoom",
+      "camera_motion": "static"
+    },
+    {
+      "scene_id": "s3",
+      "image_filename": "cake_cutting.jpg",
+      "start_seconds": 2.7,
+      "duration_seconds": 1.3,
+      "caption": "CUT IT UP",
+      "transition_in": "hard-cut",
+      "camera_motion": "static"
+    },
+    {
+      "scene_id": "s4",
+      "image_filename": "guests_laughing.jpg",
+      "start_seconds": 4.0,
+      "duration_seconds": 1.5,
+      "caption": "ENERGY!",
+      "transition_in": "hard-cut",
+      "camera_motion": "static"
+    },
+    {
+      "scene_id": "s5",
+      "image_filename": "first_dance.jpg",
+      "start_seconds": 5.5,
+      "duration_seconds": 1.3,
+      "caption": "ON THE FLOOR",
+      "transition_in": "zoom",
+      "camera_motion": "static"
+    },
+    {
+      "scene_id": "s6",
+      "image_filename": "sunset_exit.jpg",
+      "start_seconds": 6.8,
+      "duration_seconds": 1.2,
+      "caption": "UNTIL NEXT TIME",
+      "transition_in": "zoom",
+      "camera_motion": "static"
+    }
+  ],
+  "total_duration_seconds": 14.0,
+  "narrative_summary": "Fast hard-cutting sequence hitting every high-energy beat in quick succession with bold all-caps captions, no slow camera moves."
+}

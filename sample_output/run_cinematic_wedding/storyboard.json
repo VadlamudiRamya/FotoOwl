@@ -1,0 +1,52 @@
+{
+  "title": "A Quiet Forever",
+  "scenes": [
+    {
+      "scene_id": "s1",
+      "image_filename": "couple_smiling.jpg",
+      "start_seconds": 0.0,
+      "duration_seconds": 4.5,
+      "caption": "it began here",
+      "transition_in": "crossfade",
+      "camera_motion": "ken-burns-in"
+    },
+    {
+      "scene_id": "s2",
+      "image_filename": "rings_closeup.jpg",
+      "start_seconds": 4.5,
+      "duration_seconds": 4.0,
+      "caption": null,
+      "transition_in": "crossfade",
+      "camera_motion": "ken-burns-in"
+    },
+    {
+      "scene_id": "s3",
+      "image_filename": "first_dance.jpg",
+      "start_seconds": 8.5,
+      "duration_seconds": 5.0,
+      "caption": "every step, together",
+      "transition_in": "crossfade",
+      "camera_motion": "ken-burns-out"
+    },
+    {
+      "scene_id": "s4",
+      "image_filename": "cake_cutting.jpg",
+      "start_seconds": 13.5,
+      "duration_seconds": 4.5,
+      "caption": "sweetness shared",
+      "transition_in": "crossfade",
+      "camera_motion": "static"
+    },
+    {
+      "scene_id": "s5",
+      "image_filename": "sunset_exit.jpg",
+      "start_seconds": 18.0,
+      "duration_seconds": 6.0,
+      "caption": "forever starts now",
+      "transition_in": "crossfade",
+      "camera_motion": "ken-burns-out"
+    }
+  ],
+  "total_duration_seconds": 24.0,
+  "narrative_summary": "A slow emotional arc from intimacy (rings, smiles) through celebration (dance, cake) to a nostalgic sunset closer, with minimal warm-toned captions throughout."
+}

@@ -1,0 +1,1 @@
+﻿src/index.ts(2,15): error TS5097: An import path can only end with a '.tsx' extension when 'allowImportingTsExtensions' is enabled.
